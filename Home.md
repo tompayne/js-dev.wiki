@@ -2,20 +2,20 @@ https://docs.google.com/document/d/1pI7iQ4gCJR3M3dBFYyIbwe7V2moGjkPbbwqBhWWmbJ0/
 
 
 
-var fish = {
-  type : "steelhead",
-  water : "fresh",
+`var fish = {`
+  `type : "steelhead",`
+  `water : "fresh",`
   
   
-  catch : function(){
-  if(fish.type === "bass"){
-  alert("this is not a steelhead");
-  } else if (fish.water === "salt"){
-  alert("this is not a river");
-  }
+  `catch : function(){`
+  `if(fish.type === "bass"){`
+  `alert("this is not a steelhead");`
+  `} else if (fish.water === "salt"){`
+  `alert("this is not a river");`
+  `}`
   
-  }
-};
+  `}`
+`};`
 
 //fish.type = "bass";
 fish["water"] = "salt"
